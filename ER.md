@@ -25,7 +25,7 @@ The artifact's primary objective is to enhance communication and understanding o
 
 The information following below is regarding Tech Crafted actors.
 
-![actors](https://raw.githubusercontent.com/duardoliveiras/tech-crafted/main/uploads/actors.png)
+![actors](https://raw.githubusercontent.com/duardoliveiras/tech-crafted-events/main/uploads/actors.png)
 
 Figure 1: Stackholder
 
@@ -773,7 +773,7 @@ The artifact goals for Tech Crafted, an event platform, are to streamline event 
 Tech Crafted is organized into 6 main areas. Our static pages allow you to read information about our website and also register or log in. The admin area where the administrator can access the admin panel. The event organizer area, where you can view information about the created event, such as the remaining number of tickets, the number of participants, and also analytical data. The participant area where you can see all registered events and also have the option to cancel registration. The visitor area can only search for events and view events. The user section includes various profile settings pages, event creation, notifications, PayPal payment, and access to the forum.
 
 The following image shows the Tech Crafted application sitemap:
-![sitemap](https://raw.githubusercontent.com/duardoliveiras/tech-crafted/main/uploads/sitemap.png)
+![sitemap](https://raw.githubusercontent.com/duardoliveiras/tech-crafted-events/main/uploads/sitemap.png)
 
 Figure 2: Sitemap
 
@@ -783,13 +783,13 @@ Figure 2: Sitemap
 The wireframes for item UI11 (create event)  and UI15 (search for events) can be seen in more detail in figure 2 and figure 3, respectively.
 
 #### UI11: Create Event
-![tela_create_event_desc](https://raw.githubusercontent.com/duardoliveiras/tech-crafted/main/uploads/create_event.png)
+![tela_create_event_desc](https://raw.githubusercontent.com/duardoliveiras/tech-crafted-events/main/uploads/create_event.png)
 
 Figure 3: Create event
 
 #### UI15: Events Page
 
-![tela_events_desc](https://raw.githubusercontent.com/duardoliveiras/tech-crafted/main/uploads/events.png)
+![tela_events_desc](https://raw.githubusercontent.com/duardoliveiras/tech-crafted-events/main/uploads/events.png)
 
 Figure 4: Events page
 
